@@ -1,0 +1,42 @@
+.error-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.error-banner-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.error-banner-icon {
+  font-size: 18px;
+  color: #DC2626;
+}
+
+.error-banner-message {
+  margin: 0;
+  color: #991B1B;
+  font-size: 14px;
+}
+
+.error-banner-close {
+  background: none;
+  border: none;
+  color: #991B1B;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+
+.error-banner-close:hover {
+  background: #FEE2E2;
+}

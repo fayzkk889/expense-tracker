@@ -1,0 +1,114 @@
+.summary-card {
+    background: #ffffff;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.summary-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.summary-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.month-picker {
+    padding: 8px 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #374151;
+    background: #F9FAFB;
+    cursor: pointer;
+}
+
+.month-picker:focus {
+    outline: none;
+    border-color: #6366F1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.summary-total {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 16px;
+    background: linear-gradient(135deg, #EEF2FF, #E0E7FF);
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.total-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #4338CA;
+}
+
+.total-amount {
+    font-size: 28px;
+    font-weight: 700;
+    color: #312E81;
+}
+
+.summary-loading,
+.summary-empty {
+    text-align: center;
+    color: #9CA3AF;
+    font-size: 14px;
+    padding: 16px 0;
+    margin: 0;
+}
+
+.category-breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.breakdown-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    background: #F9FAFB;
+    border-radius: 8px;
+}
+
+.breakdown-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.breakdown-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.breakdown-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.breakdown-count {
+    font-size: 12px;
+    color: #9CA3AF;
+}
+
+.breakdown-total {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
+    font-variant-numeric: tabular-nums;
+}
